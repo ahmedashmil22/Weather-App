@@ -21,10 +21,10 @@ export default function InfoBox({ info }) {
     const PLEASANT_URL = "https://static.vecteezy.com/system/resources/thumbnails/059/550/821/small/sunny-summer-landscape-with-fluffy-white-clouds-over-a-field-of-wildflowers-photo.jpg";
 
     const getCondition = ({ weather, temp }) => {
-    if (/snow|sleet/.test(weather) || temp <= 6) return "snow";
+    if (/snow|sleet/.test(weather) || temp <= 1) return "snow";
     if (/rain|drizzle|thunderstorm/.test(weather)) return "rain";
     if (/fog|mist|haze|smoke/.test(weather)) return "fog";
-    if (temp <= 20 && temp > 6) return "cold";
+    if (temp <= 20 && temp > 1) return "cold";
     if (temp >= 30) return "hot";
     return "pleasant";
     };
